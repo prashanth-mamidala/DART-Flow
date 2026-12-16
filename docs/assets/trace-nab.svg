@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="340" viewBox="0 0 860 340" role="img">
+<rect width="860" height="340" fill="#ffffff"/>
+<text x="56" y="22" font-family="sans-serif" font-size="15" fill="#111827">NAB: first-pass deviation E_D,t per worked example</text>
+<rect x="59.0" y="241.2" width="46.5" height="34.8" fill="#15803d"><title>nab-01 record 0 deviation 0.0406 category normal_pass</title></rect>
+<text x="82.3" y="290" font-family="sans-serif" font-size="9" fill="#374151" text-anchor="middle">1</text>
+<rect x="111.5" y="226.8" width="46.5" height="49.2" fill="#15803d"><title>nab-02 record 10110 deviation 0.0574 category normal_pass</title></rect>
+<text x="134.8" y="290" font-family="sans-serif" font-size="9" fill="#374151" text-anchor="middle">2</text>
+<rect x="164.1" y="212.1" width="46.5" height="63.9" fill="#15803d"><title>nab-03 record 19983 deviation 0.0745 category normal_pass</title></rect>
+<text x="187.3" y="290" font-family="sans-serif" font-size="9" fill="#374151" text-anchor="middle">3</text>
+<rect x="216.6" y="176.8" width="46.5" height="99.2" fill="#b91c1c"><title>nab-04 record 2388 deviation 0.1157 category high_sensitivity</title></rect>
+<text x="239.9" y="290" font-family="sans-serif" font-size="9" fill="#374151" text-anchor="middle">4</text>
+<rect x="269.1" y="146.7" width="46.5" height="129.3" fill="#b91c1c"><title>nab-05 record 8557 deviation 0.1509 category high_sensitivity</title></rect>
+<text x="292.4" y="290" font-family="sans-serif" font-size="9" fill="#374151" text-anchor="middle">5</text>
+<rect x="321.7" y="225.7" width="46.5" height="50.3" fill="#15803d"><title>nab-06 record 19992 deviation 0.0587 category high_sensitivity</title></rect>
+<text x="344.9" y="290" font-family="sans-serif" font-size="9" fill="#374151" text-anchor="middle">6</text>
+<rect x="374.2" y="53.2" width="46.5" height="222.8" fill="#d97706"><title>nab-07 record 2 deviation 0.2600 category certificate_failure_recovery</title></rect>
+<text x="397.5" y="290" font-family="sans-serif" font-size="9" fill="#374151" text-anchor="middle">7</text>
+<rect x="426.7" y="94.1" width="46.5" height="181.9" fill="#d97706"><title>nab-08 record 10152 deviation 0.2122 category certificate_failure_recovery</title></rect>
+<text x="450.0" y="290" font-family="sans-serif" font-size="9" fill="#374151" text-anchor="middle">8</text>
+<rect x="479.3" y="100.9" width="46.5" height="175.1" fill="#d97706"><title>nab-09 record 19997 deviation 0.2043 category certificate_failure_recovery</title></rect>
+<text x="502.5" y="290" font-family="sans-serif" font-size="9" fill="#374151" text-anchor="middle">9</text>
+<rect x="531.8" y="247.8" width="46.5" height="28.2" fill="#b91c1c"><title>nab-10 record 2392 deviation 0.0329 category first_pass_decision_flip</title></rect>
+<text x="555.1" y="290" font-family="sans-serif" font-size="9" fill="#374151" text-anchor="middle">10</text>
+<rect x="584.3" y="83.2" width="46.5" height="192.8" fill="#d97706"><title>nab-11 record 8560 deviation 0.2249 category first_pass_decision_flip</title></rect>
+<text x="607.6" y="290" font-family="sans-serif" font-size="9" fill="#374151" text-anchor="middle">11</text>
+<rect x="636.9" y="169.7" width="46.5" height="106.3" fill="#b91c1c"><title>nab-12 record 19993 deviation 0.1240 category first_pass_decision_flip</title></rect>
+<text x="660.1" y="290" font-family="sans-serif" font-size="9" fill="#374151" text-anchor="middle">12</text>
+<rect x="689.4" y="239.3" width="46.5" height="36.7" fill="#b91c1c"><title>nab-13 record 2393 deviation 0.0428 category final_decision_changed</title></rect>
+<text x="712.7" y="290" font-family="sans-serif" font-size="9" fill="#374151" text-anchor="middle">13</text>
+<rect x="741.9" y="164.3" width="46.5" height="111.7" fill="#b91c1c"><title>nab-14 record 6929 deviation 0.1303 category final_decision_changed</title></rect>
+<text x="765.2" y="290" font-family="sans-serif" font-size="9" fill="#374151" text-anchor="middle">14</text>
+<rect x="794.5" y="213.2" width="46.5" height="62.8" fill="#b91c1c"><title>nab-15 record 19991 deviation 0.0733 category final_decision_changed</title></rect>
+<text x="817.7" y="290" font-family="sans-serif" font-size="9" fill="#374151" text-anchor="middle">15</text>
+<line x1="56" y1="104.6" x2="844" y2="104.6" stroke="#111827" stroke-dasharray="5 4"/>
+<text x="844" y="98.6" font-family="sans-serif" font-size="11" fill="#111827" text-anchor="end">epsilon = 0.20 (Eq. 4 certificate limit)</text>
+<line x1="56" y1="276" x2="844" y2="276" stroke="#9ca3af"/>
+<rect x="56" y="312" width="12" height="12" fill="#15803d"/>
+<text x="73" y="322" font-family="sans-serif" font-size="11" fill="#374151">certificate passed</text>
+<rect x="246" y="312" width="12" height="12" fill="#d97706"/>
+<text x="263" y="322" font-family="sans-serif" font-size="11" fill="#374151">certificate failed, CRVE recovery</text>
+<rect x="526" y="312" width="12" height="12" fill="#b91c1c"/>
+<text x="543" y="322" font-family="sans-serif" font-size="11" fill="#374151">final decision changed</text>
+</svg>

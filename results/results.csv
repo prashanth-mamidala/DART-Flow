@@ -1,0 +1,16 @@
+dataset,method,records,decision_accuracy_pct,invariance_rate_pct,mean_regret,latency_ms_per_record,throughput_records_per_sec,mean_cost_units,certification_failures,recovery_rate_pct,overhead_vs_standard_stream_pct
+nab,conventional_etl,20000,97.66,85.95,0.0135,0.0025,400196.4,0.85,0,,41.67
+nab,rule_based,20000,97.42,79.72,0.0151,0.0026,389330.7,0.4707,0,,-21.55
+nab,standard_stream,20000,98.02,85.32,0.0112,0.0024,414995.9,0.6,0,,0.0
+nab,ai_adaptive,20000,97.92,84.61,0.0118,0.0024,408460.9,0.4114,0,,-31.43
+nab,dart_flow,20000,98.4,100.0,0.0089,0.0046,217618.7,1.2206,2811,100.0,103.43
+uci_electricity,conventional_etl,20000,97.52,92.77,0.0149,0.0025,404249.0,0.85,0,,41.67
+uci_electricity,rule_based,20000,97.5,90.81,0.0149,0.0026,389841.7,0.4686,0,,-21.9
+uci_electricity,standard_stream,20000,92.22,53.05,0.0564,0.0024,413166.2,0.6,0,,0.0
+uci_electricity,ai_adaptive,20000,90.44,55.66,0.076,0.0025,406634.6,0.3913,0,,-34.78
+uci_electricity,dart_flow,20000,98.31,100.0,0.009,0.0046,217638.7,1.148,1360,100.0,91.33
+nyc_taxi,conventional_etl,744,95.16,60.22,0.031,0.0024,412055.3,0.85,0,,41.67
+nyc_taxi,rule_based,744,95.3,48.92,0.0299,0.0028,357284.4,0.472,0,,-21.33
+nyc_taxi,standard_stream,744,90.19,18.41,0.0728,0.0023,429241.3,0.6,0,,0.0
+nyc_taxi,ai_adaptive,744,90.19,22.04,0.074,0.0024,420289.6,0.4236,0,,-29.4
+nyc_taxi,dart_flow,744,98.52,100.0,0.0082,0.0047,211301.1,1.5115,321,100.0,151.92

@@ -1,0 +1,8 @@
+{
+  "epsilon": 0.20,
+  "total_regret_budget": 0.02,
+  "decision_quantile": 0.90,
+  "rolling_window": 24,
+  "seed": 42,
+  "max_records_per_dataset": 20000
+}

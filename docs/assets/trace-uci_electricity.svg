@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="340" viewBox="0 0 860 340" role="img">
+<rect width="860" height="340" fill="#ffffff"/>
+<text x="56" y="22" font-family="sans-serif" font-size="15" fill="#111827">UCI Electricity subset: first-pass deviation E_D,t per worked example</text>
+<rect x="59.0" y="273.2" width="46.5" height="2.8" fill="#15803d"><title>uci_electricity-01 record 0 deviation 0.0267 category normal_pass</title></rect>
+<text x="82.3" y="290" font-family="sans-serif" font-size="9" fill="#374151" text-anchor="middle">1</text>
+<rect x="111.5" y="272.0" width="46.5" height="4.0" fill="#15803d"><title>uci_electricity-02 record 10000 deviation 0.0384 category normal_pass</title></rect>
+<text x="134.8" y="290" font-family="sans-serif" font-size="9" fill="#374151" text-anchor="middle">2</text>
+<rect x="164.1" y="262.0" width="46.5" height="14.0" fill="#15803d"><title>uci_electricity-03 record 19997 deviation 0.1346 category normal_pass</title></rect>
+<text x="187.3" y="290" font-family="sans-serif" font-size="9" fill="#374151" text-anchor="middle">3</text>
+<rect x="216.6" y="273.0" width="46.5" height="3.0" fill="#b91c1c"><title>uci_electricity-04 record 2013 deviation 0.0287 category high_sensitivity</title></rect>
+<text x="239.9" y="290" font-family="sans-serif" font-size="9" fill="#374151" text-anchor="middle">4</text>
+<rect x="269.1" y="267.8" width="46.5" height="8.2" fill="#15803d"><title>uci_electricity-05 record 5158 deviation 0.0786 category high_sensitivity</title></rect>
+<text x="292.4" y="290" font-family="sans-serif" font-size="9" fill="#374151" text-anchor="middle">5</text>
+<rect x="321.7" y="272.7" width="46.5" height="3.3" fill="#b91c1c"><title>uci_electricity-06 record 19813 deviation 0.0318 category high_sensitivity</title></rect>
+<text x="344.9" y="290" font-family="sans-serif" font-size="9" fill="#374151" text-anchor="middle">6</text>
+<rect x="374.2" y="254.2" width="46.5" height="21.8" fill="#d97706"><title>uci_electricity-07 record 13 deviation 0.2095 category certificate_failure_recovery</title></rect>
+<text x="397.5" y="290" font-family="sans-serif" font-size="9" fill="#374151" text-anchor="middle">7</text>
+<rect x="426.7" y="141.8" width="46.5" height="134.2" fill="#d97706"><title>uci_electricity-08 record 10980 deviation 1.2916 category certificate_failure_recovery</title></rect>
+<text x="450.0" y="290" font-family="sans-serif" font-size="9" fill="#374151" text-anchor="middle">8</text>
+<rect x="479.3" y="189.8" width="46.5" height="86.2" fill="#d97706"><title>uci_electricity-09 record 19999 deviation 0.8301 category certificate_failure_recovery</title></rect>
+<text x="502.5" y="290" font-family="sans-serif" font-size="9" fill="#374151" text-anchor="middle">9</text>
+<rect x="531.8" y="265.6" width="46.5" height="10.4" fill="#b91c1c"><title>uci_electricity-10 record 374 deviation 0.1001 category first_pass_decision_flip</title></rect>
+<text x="555.1" y="290" font-family="sans-serif" font-size="9" fill="#374151" text-anchor="middle">10</text>
+<rect x="584.3" y="190.7" width="46.5" height="85.3" fill="#d97706"><title>uci_electricity-11 record 7246 deviation 0.8210 category first_pass_decision_flip</title></rect>
+<text x="607.6" y="290" font-family="sans-serif" font-size="9" fill="#374151" text-anchor="middle">11</text>
+<rect x="636.9" y="36.0" width="46.5" height="240.0" fill="#d97706"><title>uci_electricity-12 record 19724 deviation 2.3103 category first_pass_decision_flip</title></rect>
+<text x="660.1" y="290" font-family="sans-serif" font-size="9" fill="#374151" text-anchor="middle">12</text>
+<rect x="689.4" y="262.2" width="46.5" height="13.8" fill="#b91c1c"><title>uci_electricity-13 record 2154 deviation 0.1326 category final_decision_changed</title></rect>
+<text x="712.7" y="290" font-family="sans-serif" font-size="9" fill="#374151" text-anchor="middle">13</text>
+<rect x="741.9" y="271.8" width="46.5" height="4.2" fill="#b91c1c"><title>uci_electricity-14 record 5296 deviation 0.0406 category final_decision_changed</title></rect>
+<text x="765.2" y="290" font-family="sans-serif" font-size="9" fill="#374151" text-anchor="middle">14</text>
+<rect x="794.5" y="267.7" width="46.5" height="8.3" fill="#b91c1c"><title>uci_electricity-15 record 19555 deviation 0.0795 category final_decision_changed</title></rect>
+<text x="817.7" y="290" font-family="sans-serif" font-size="9" fill="#374151" text-anchor="middle">15</text>
+<line x1="56" y1="255.2" x2="844" y2="255.2" stroke="#111827" stroke-dasharray="5 4"/>
+<text x="844" y="249.2" font-family="sans-serif" font-size="11" fill="#111827" text-anchor="end">epsilon = 0.20 (Eq. 4 certificate limit)</text>
+<line x1="56" y1="276" x2="844" y2="276" stroke="#9ca3af"/>
+<rect x="56" y="312" width="12" height="12" fill="#15803d"/>
+<text x="73" y="322" font-family="sans-serif" font-size="11" fill="#374151">certificate passed</text>
+<rect x="246" y="312" width="12" height="12" fill="#d97706"/>
+<text x="263" y="322" font-family="sans-serif" font-size="11" fill="#374151">certificate failed, CRVE recovery</text>
+<rect x="526" y="312" width="12" height="12" fill="#b91c1c"/>
+<text x="543" y="322" font-family="sans-serif" font-size="11" fill="#374151">final decision changed</text>
+</svg>
