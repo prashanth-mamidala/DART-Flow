@@ -1,0 +1,25 @@
+Dataset: nab
+  records: 20000
+  conventional_etl: accuracy 97.66% invariance 85.95% regret 0.0135
+  rule_based: accuracy 97.42% invariance 79.72% regret 0.0151
+  standard_stream: accuracy 98.02% invariance 85.32% regret 0.0112
+  ai_adaptive: accuracy 97.92% invariance 84.61% regret 0.0118
+  dart_flow: accuracy 98.4% invariance 100.0% regret 0.0089
+Dataset: yahoo_webscope_s5
+  not run: Yahoo Webscope S5 requires a signed Yahoo Data Sharing Agreement for academic non-commercial research, and the YahooResearch Hugging Face mirror requires login and accepting conditions. No credentials or agreement were used, and no unauthorized mirror was downloaded.
+Dataset: uci_electricity
+  records: 20000
+  conventional_etl: accuracy 97.52% invariance 92.77% regret 0.0149
+  rule_based: accuracy 97.5% invariance 90.81% regret 0.0149
+  standard_stream: accuracy 92.22% invariance 53.05% regret 0.0564
+  ai_adaptive: accuracy 90.44% invariance 55.66% regret 0.076
+  dart_flow: accuracy 98.31% invariance 100.0% regret 0.009
+Dataset: nyc_taxi
+  records: 744
+  conventional_etl: accuracy 95.16% invariance 60.22% regret 0.031
+  rule_based: accuracy 95.3% invariance 48.92% regret 0.0299
+  standard_stream: accuracy 90.19% invariance 18.41% regret 0.0728
+  ai_adaptive: accuracy 90.19% invariance 22.04% regret 0.074
+  dart_flow: accuracy 98.52% invariance 100.0% regret 0.0082
+Wrote /home/hatch/workspace/your_files/ngccom-2026-dart-flow-presentation/dart-flow-repo/results/results.json
+Wrote /home/hatch/workspace/your_files/ngccom-2026-dart-flow-presentation/dart-flow-repo/results/results.csv

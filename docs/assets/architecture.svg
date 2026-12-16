@@ -1,0 +1,128 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="760" viewBox="0 0 1100 760" font-family="Helvetica, Arial, sans-serif">
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#444"/></marker>
+    <style>
+      .box{stroke:#333;stroke-width:1.4;rx:10}
+      .t{font-size:15px;font-weight:bold;fill:#111}
+      .s{font-size:12px;fill:#333}
+      .e{font-size:12px;fill:#555;font-style:italic}
+      .l{stroke:#444;stroke-width:1.6;fill:none;marker-end:url(#a)}
+      .d{stroke:#888;stroke-width:1.3;fill:none;stroke-dasharray:5 4;marker-end:url(#a)}
+    </style>
+  </defs>
+  <rect width="1100" height="760" fill="#fff"/>
+  <text x="550" y="34" text-anchor="middle" font-size="20" font-weight="bold">DART-Flow architecture: Decision-Aware Regret-Triggered Dataflow</text>
+  <text x="550" y="56" text-anchor="middle" class="e">Per-record flow as implemented in this lab (src/dart_flow/pipeline.py). Cooperating stages in sequence, not autonomous agents.</text>
+
+  <!-- Data sources -->
+  <rect x="30" y="85" width="230" height="150" class="box" fill="#eef3fb"/>
+  <text x="145" y="108" text-anchor="middle" class="t">Data sources</text>
+  <text x="45" y="132" class="s">NAB (3 series)</text>
+  <text x="45" y="152" class="s">UCI Electricity (subset)</text>
+  <text x="45" y="172" class="s">NYC Taxi Jan 2024 (hourly)</text>
+  <text x="45" y="192" class="s" fill="#a33">Yahoo S5: not run (gated)</text>
+  <text x="45" y="218" class="e">data/loaders.py</text>
+
+  <!-- Context build -->
+  <rect x="300" y="85" width="300" height="150" class="box" fill="#eef3fb"/>
+  <text x="450" y="108" text-anchor="middle" class="t">Record context + corruption</text>
+  <text x="315" y="132" class="s">Clean value → reference score and decision</text>
+  <text x="315" y="152" class="s">(threshold 1.0 at 90th percentile)</text>
+  <text x="315" y="172" class="s">Observed value: noise 0.12×IQR, 5% missing,</text>
+  <text x="315" y="190" class="s">3% delayed, seed 42 (lab choices)</text>
+  <text x="315" y="218" class="e">pipeline.build_contexts</text>
+
+  <!-- DSME -->
+  <rect x="640" y="85" width="200" height="150" class="box" fill="#fdf3e3"/>
+  <text x="740" y="108" text-anchor="middle" class="t">1. DSME</text>
+  <text x="740" y="128" text-anchor="middle" class="s">Decision Sensitivity</text>
+  <text x="740" y="144" text-anchor="middle" class="s">Mapping Engine</text>
+  <text x="740" y="170" text-anchor="middle" class="s">Perturbation-ratio</text>
+  <text x="740" y="186" text-anchor="middle" class="s">sensitivity per record</text>
+  <text x="740" y="218" text-anchor="middle" class="e">Eq. (2) · dsme.py</text>
+
+  <!-- Regret budget -->
+  <rect x="870" y="85" width="200" height="150" class="box" fill="#fdf3e3"/>
+  <text x="970" y="108" text-anchor="middle" class="t">2. Regret-Budget</text>
+  <text x="970" y="126" text-anchor="middle" class="t">Allocation Controller</text>
+  <text x="970" y="152" text-anchor="middle" class="s">Total budget 0.02 split by</text>
+  <text x="970" y="168" text-anchor="middle" class="s">inverse sensitivity weights</text>
+  <text x="970" y="184" text-anchor="middle" class="s">(sensitive → stricter)</text>
+  <text x="970" y="218" text-anchor="middle" class="e">Eqs. (5), (6) · regret_budget.py</text>
+
+  <!-- AFPE -->
+  <rect x="870" y="290" width="200" height="150" class="box" fill="#fdf3e3"/>
+  <text x="970" y="313" text-anchor="middle" class="t">3. AFPE</text>
+  <text x="970" y="331" text-anchor="middle" class="s">Adaptive Fidelity Processing</text>
+  <text x="970" y="355" text-anchor="middle" class="s">Cheapest config predicted to</text>
+  <text x="970" y="371" text-anchor="middle" class="s">meet invariance + regret limits</text>
+  <text x="970" y="395" text-anchor="middle" class="s">aggressive · quantized · smoothed</text>
+  <text x="970" y="411" text-anchor="middle" class="s">· cleaned · full</text>
+  <text x="970" y="430" text-anchor="middle" class="e">Eq. (7) · afpe.py</text>
+
+  <!-- DICE -->
+  <rect x="600" y="290" width="220" height="150" class="box" fill="#e6f4ea"/>
+  <text x="710" y="313" text-anchor="middle" class="t">4. DICE</text>
+  <text x="710" y="331" text-anchor="middle" class="s">Decision-Invariance Certification</text>
+  <text x="710" y="357" text-anchor="middle" class="s">E_D,t = |score(processed) −</text>
+  <text x="710" y="373" text-anchor="middle" class="s">score(reference)|</text>
+  <text x="710" y="397" text-anchor="middle" class="s">Certify if E_D,t ≤ ε_t (lab ε = 0.20)</text>
+  <text x="710" y="430" text-anchor="middle" class="e">Eq. (4) · dice.py</text>
+
+  <!-- Certified -->
+  <rect x="300" y="290" width="240" height="100" class="box" fill="#d7efdd"/>
+  <text x="420" y="318" text-anchor="middle" class="t">Certified output</text>
+  <text x="420" y="342" text-anchor="middle" class="s">Decision-Invariance Certificate</text>
+  <text x="420" y="360" text-anchor="middle" class="s">issued; processed record and</text>
+  <text x="420" y="376" text-anchor="middle" class="s">decision released downstream</text>
+
+  <!-- CRVE -->
+  <rect x="600" y="500" width="220" height="170" class="box" fill="#fbe5e5"/>
+  <text x="710" y="523" text-anchor="middle" class="t">5. CRVE</text>
+  <text x="710" y="541" text-anchor="middle" class="s">Counterfactual Recovery and</text>
+  <text x="710" y="557" text-anchor="middle" class="s">Validation Engine</text>
+  <text x="710" y="581" text-anchor="middle" class="s">Try higher-cost configs ranked</text>
+  <text x="710" y="597" text-anchor="middle" class="s">by regret + cost, re-certify</text>
+  <text x="710" y="621" text-anchor="middle" class="s">None pass → retain reference</text>
+  <text x="710" y="637" text-anchor="middle" class="s">snapshot (full fidelity)</text>
+  <text x="710" y="660" text-anchor="middle" class="e">Eq. (8) · crve.py</text>
+
+  <!-- Feedback -->
+  <rect x="870" y="500" width="200" height="170" class="box" fill="#f1ecf8"/>
+  <text x="970" y="523" text-anchor="middle" class="t">Validation feedback</text>
+  <text x="970" y="549" text-anchor="middle" class="s">After 20 consecutive</text>
+  <text x="970" y="565" text-anchor="middle" class="s">failures, AFPE tolerance</text>
+  <text x="970" y="581" text-anchor="middle" class="s">tightens ε ← max(0.05, 0.95ε)</text>
+  <text x="970" y="660" text-anchor="middle" class="e">Eq. (10) · pipeline.py</text>
+
+  <!-- Metrics -->
+  <rect x="30" y="460" width="510" height="210" class="box" fill="#f5f5f5"/>
+  <text x="285" y="485" text-anchor="middle" class="t">Evaluation and objective</text>
+  <text x="45" y="512" class="s">Eq. (9): minimize weighted cost + latency + regret</text>
+  <text x="45" y="538" class="s">Metrics per method: decision accuracy, invariance rate, mean regret,</text>
+  <text x="45" y="556" class="s">latency, throughput, cost units, overhead vs standard stream,</text>
+  <text x="45" y="574" class="s">certification failures, recovery rate</text>
+  <text x="45" y="600" class="s">Baselines on same records: conventional ETL, rule-based,</text>
+  <text x="45" y="618" class="s">standard stream, AI adaptive</text>
+  <text x="45" y="644" class="e">experiment.py → results/results.{json,csv} · traces.py → docs/examples.md</text>
+
+  <!-- Arrows -->
+  <path d="M260,160 L298,160" class="l"/>
+  <path d="M600,160 L638,160" class="l"/>
+  <path d="M840,160 L868,160" class="l"/>
+  <path d="M970,235 L970,288" class="l"/>
+  <text x="980" y="266" class="s">stage budgets</text>
+  <path d="M870,365 L822,365" class="l"/>
+  <text x="846" y="380" class="s" text-anchor="middle">value</text>
+  <path d="M600,340 L542,340" class="l"/>
+  <text x="552" y="330" class="s" fill="#2a7">pass</text>
+  <path d="M710,440 L710,498" class="l"/>
+  <text x="720" y="474" class="s" fill="#c33">fail</text>
+  <path d="M600,600 C480,600 470,420 420,392" class="l"/>
+  <text x="452" y="455" class="s">recovered or</text><text x="452" y="471" class="s">reference retained</text>
+  <path d="M820,585 L868,585" class="d"/>
+  <path d="M970,500 L970,442" class="d"/>
+  <path d="M420,390 L420,400 L285,400 L285,458" class="l"/>
+
+  <text x="550" y="730" text-anchor="middle" class="e">Thresholds, ε, budget, costs and corruption rates are lab simulation choices, not paper parameters.</text>
+</svg>

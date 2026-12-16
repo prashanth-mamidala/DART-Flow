@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="340" viewBox="0 0 860 340" role="img">
+<rect width="860" height="340" fill="#ffffff"/>
+<text x="56" y="22" font-family="sans-serif" font-size="15" fill="#111827">NYC Taxi hourly counts: first-pass deviation E_D,t per worked example</text>
+<rect x="59.0" y="249.2" width="46.5" height="26.8" fill="#15803d"><title>nyc_taxi-01 record 1 deviation 0.1824 category normal_pass</title></rect>
+<text x="82.3" y="290" font-family="sans-serif" font-size="9" fill="#374151" text-anchor="middle">1</text>
+<rect x="111.5" y="259.6" width="46.5" height="16.4" fill="#15803d"><title>nyc_taxi-02 record 354 deviation 0.1116 category normal_pass</title></rect>
+<text x="134.8" y="290" font-family="sans-serif" font-size="9" fill="#374151" text-anchor="middle">2</text>
+<rect x="164.1" y="274.6" width="46.5" height="1.4" fill="#15803d"><title>nyc_taxi-03 record 743 deviation 0.0098 category normal_pass</title></rect>
+<text x="187.3" y="290" font-family="sans-serif" font-size="9" fill="#374151" text-anchor="middle">3</text>
+<rect x="216.6" y="265.1" width="46.5" height="10.9" fill="#b91c1c"><title>nyc_taxi-04 record 0 deviation 0.0741 category high_sensitivity</title></rect>
+<text x="239.9" y="290" font-family="sans-serif" font-size="9" fill="#374151" text-anchor="middle">4</text>
+<rect x="269.1" y="274.9" width="46.5" height="1.1" fill="#15803d"><title>nyc_taxi-05 record 423 deviation 0.0075 category high_sensitivity</title></rect>
+<text x="292.4" y="290" font-family="sans-serif" font-size="9" fill="#374151" text-anchor="middle">5</text>
+<rect x="321.7" y="250.1" width="46.5" height="25.9" fill="#15803d"><title>nyc_taxi-06 record 741 deviation 0.1762 category high_sensitivity</title></rect>
+<text x="344.9" y="290" font-family="sans-serif" font-size="9" fill="#374151" text-anchor="middle">6</text>
+<rect x="374.2" y="206.2" width="46.5" height="69.8" fill="#d97706"><title>nyc_taxi-07 record 2 deviation 0.4743 category certificate_failure_recovery</title></rect>
+<text x="397.5" y="290" font-family="sans-serif" font-size="9" fill="#374151" text-anchor="middle">7</text>
+<rect x="426.7" y="36.0" width="46.5" height="240.0" fill="#d97706"><title>nyc_taxi-08 record 377 deviation 1.6316 category certificate_failure_recovery</title></rect>
+<text x="450.0" y="290" font-family="sans-serif" font-size="9" fill="#374151" text-anchor="middle">8</text>
+<rect x="479.3" y="221.8" width="46.5" height="54.2" fill="#d97706"><title>nyc_taxi-09 record 734 deviation 0.3687 category certificate_failure_recovery</title></rect>
+<text x="502.5" y="290" font-family="sans-serif" font-size="9" fill="#374151" text-anchor="middle">9</text>
+<rect x="531.8" y="186.0" width="46.5" height="90.0" fill="#d97706"><title>nyc_taxi-10 record 115 deviation 0.6120 category first_pass_decision_flip</title></rect>
+<text x="555.1" y="290" font-family="sans-serif" font-size="9" fill="#374151" text-anchor="middle">10</text>
+<rect x="584.3" y="207.9" width="46.5" height="68.1" fill="#d97706"><title>nyc_taxi-11 record 430 deviation 0.4632 category first_pass_decision_flip</title></rect>
+<text x="607.6" y="290" font-family="sans-serif" font-size="9" fill="#374151" text-anchor="middle">11</text>
+<rect x="636.9" y="272.8" width="46.5" height="3.2" fill="#b91c1c"><title>nyc_taxi-12 record 739 deviation 0.0221 category first_pass_decision_flip</title></rect>
+<text x="660.1" y="290" font-family="sans-serif" font-size="9" fill="#374151" text-anchor="middle">12</text>
+<rect x="689.4" y="259.1" width="46.5" height="16.9" fill="#b91c1c"><title>nyc_taxi-13 record 135 deviation 0.1146 category final_decision_changed</title></rect>
+<text x="712.7" y="290" font-family="sans-serif" font-size="9" fill="#374151" text-anchor="middle">13</text>
+<rect x="741.9" y="264.3" width="46.5" height="11.7" fill="#b91c1c"><title>nyc_taxi-14 record 428 deviation 0.0793 category final_decision_changed</title></rect>
+<text x="765.2" y="290" font-family="sans-serif" font-size="9" fill="#374151" text-anchor="middle">14</text>
+<rect x="794.5" y="249.0" width="46.5" height="27.0" fill="#b91c1c"><title>nyc_taxi-15 record 662 deviation 0.1833 category final_decision_changed</title></rect>
+<text x="817.7" y="290" font-family="sans-serif" font-size="9" fill="#374151" text-anchor="middle">15</text>
+<line x1="56" y1="246.6" x2="844" y2="246.6" stroke="#111827" stroke-dasharray="5 4"/>
+<text x="844" y="240.6" font-family="sans-serif" font-size="11" fill="#111827" text-anchor="end">epsilon = 0.20 (Eq. 4 certificate limit)</text>
+<line x1="56" y1="276" x2="844" y2="276" stroke="#9ca3af"/>
+<rect x="56" y="312" width="12" height="12" fill="#15803d"/>
+<text x="73" y="322" font-family="sans-serif" font-size="11" fill="#374151">certificate passed</text>
+<rect x="246" y="312" width="12" height="12" fill="#d97706"/>
+<text x="263" y="322" font-family="sans-serif" font-size="11" fill="#374151">certificate failed, CRVE recovery</text>
+<rect x="526" y="312" width="12" height="12" fill="#b91c1c"/>
+<text x="543" y="322" font-family="sans-serif" font-size="11" fill="#374151">final decision changed</text>
+</svg>

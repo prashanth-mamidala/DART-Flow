@@ -1,0 +1,247 @@
+{
+  "config": {
+    "epsilon": 0.2,
+    "total_regret_budget": 0.02,
+    "decision_quantile": 0.9,
+    "rolling_window": 24,
+    "seed": 42,
+    "max_records_per_dataset": 20000
+  },
+  "datasets": {
+    "nab": {
+      "status": "run",
+      "source": "numenta/NAB GitHub public CSV files",
+      "files": {
+        "machine_temperature_system_failure": 22695,
+        "exchange_2_cpc_results": 1624,
+        "ec2_cpu_utilization_825cc2": 4032
+      },
+      "sample": "Three named series, each normalized by its own median and IQR, concatenated in file order and capped by config",
+      "decision_task": "Alert when normalized metric score reaches the 90th percentile threshold",
+      "results": [
+        {
+          "method": "conventional_etl",
+          "records": 20000,
+          "decision_accuracy_pct": 97.66,
+          "invariance_rate_pct": 85.95,
+          "mean_regret": 0.0135,
+          "latency_ms_per_record": 0.0025,
+          "throughput_records_per_sec": 400196.4,
+          "mean_cost_units": 0.85,
+          "certification_failures": 0,
+          "recovery_rate_pct": null,
+          "overhead_vs_standard_stream_pct": 41.67
+        },
+        {
+          "method": "rule_based",
+          "records": 20000,
+          "decision_accuracy_pct": 97.42,
+          "invariance_rate_pct": 79.72,
+          "mean_regret": 0.0151,
+          "latency_ms_per_record": 0.0026,
+          "throughput_records_per_sec": 389330.7,
+          "mean_cost_units": 0.4707,
+          "certification_failures": 0,
+          "recovery_rate_pct": null,
+          "overhead_vs_standard_stream_pct": -21.55
+        },
+        {
+          "method": "standard_stream",
+          "records": 20000,
+          "decision_accuracy_pct": 98.02,
+          "invariance_rate_pct": 85.32,
+          "mean_regret": 0.0112,
+          "latency_ms_per_record": 0.0024,
+          "throughput_records_per_sec": 414995.9,
+          "mean_cost_units": 0.6,
+          "certification_failures": 0,
+          "recovery_rate_pct": null,
+          "overhead_vs_standard_stream_pct": 0.0
+        },
+        {
+          "method": "ai_adaptive",
+          "records": 20000,
+          "decision_accuracy_pct": 97.92,
+          "invariance_rate_pct": 84.61,
+          "mean_regret": 0.0118,
+          "latency_ms_per_record": 0.0024,
+          "throughput_records_per_sec": 408460.9,
+          "mean_cost_units": 0.4114,
+          "certification_failures": 0,
+          "recovery_rate_pct": null,
+          "overhead_vs_standard_stream_pct": -31.43
+        },
+        {
+          "method": "dart_flow",
+          "records": 20000,
+          "decision_accuracy_pct": 98.4,
+          "invariance_rate_pct": 100.0,
+          "mean_regret": 0.0089,
+          "latency_ms_per_record": 0.0046,
+          "throughput_records_per_sec": 217618.7,
+          "mean_cost_units": 1.2206,
+          "certification_failures": 2811,
+          "recovery_rate_pct": 100.0,
+          "overhead_vs_standard_stream_pct": 103.43
+        }
+      ]
+    },
+    "yahoo_webscope_s5": {
+      "status": "not_run",
+      "reason": "Yahoo Webscope S5 requires a signed Yahoo Data Sharing Agreement for academic non-commercial research, and the YahooResearch Hugging Face mirror requires login and accepting conditions. No credentials or agreement were used, and no unauthorized mirror was downloaded.",
+      "decision_task": "Planned: anomaly alert on A1Benchmark real traffic series"
+    },
+    "uci_electricity": {
+      "status": "run",
+      "source": "LSTNet/GluonTS hourly aggregated subset derived from UCI ElectricityLoadDiagrams20112014",
+      "original_uci": "370 clients, 15 minute readings, zip about 249 MB, not downloaded in full for this bounded run",
+      "sample": "First 10 clients and first 2000 hourly steps, each client normalized by its own median and IQR, client-major order",
+      "matrix_shape": [
+        26304,
+        321
+      ],
+      "decision_task": "High demand alert when normalized hourly consumption reaches the 90th percentile threshold",
+      "results": [
+        {
+          "method": "conventional_etl",
+          "records": 20000,
+          "decision_accuracy_pct": 97.52,
+          "invariance_rate_pct": 92.77,
+          "mean_regret": 0.0149,
+          "latency_ms_per_record": 0.0025,
+          "throughput_records_per_sec": 404249.0,
+          "mean_cost_units": 0.85,
+          "certification_failures": 0,
+          "recovery_rate_pct": null,
+          "overhead_vs_standard_stream_pct": 41.67
+        },
+        {
+          "method": "rule_based",
+          "records": 20000,
+          "decision_accuracy_pct": 97.5,
+          "invariance_rate_pct": 90.81,
+          "mean_regret": 0.0149,
+          "latency_ms_per_record": 0.0026,
+          "throughput_records_per_sec": 389841.7,
+          "mean_cost_units": 0.4686,
+          "certification_failures": 0,
+          "recovery_rate_pct": null,
+          "overhead_vs_standard_stream_pct": -21.9
+        },
+        {
+          "method": "standard_stream",
+          "records": 20000,
+          "decision_accuracy_pct": 92.22,
+          "invariance_rate_pct": 53.05,
+          "mean_regret": 0.0564,
+          "latency_ms_per_record": 0.0024,
+          "throughput_records_per_sec": 413166.2,
+          "mean_cost_units": 0.6,
+          "certification_failures": 0,
+          "recovery_rate_pct": null,
+          "overhead_vs_standard_stream_pct": 0.0
+        },
+        {
+          "method": "ai_adaptive",
+          "records": 20000,
+          "decision_accuracy_pct": 90.44,
+          "invariance_rate_pct": 55.66,
+          "mean_regret": 0.076,
+          "latency_ms_per_record": 0.0025,
+          "throughput_records_per_sec": 406634.6,
+          "mean_cost_units": 0.3913,
+          "certification_failures": 0,
+          "recovery_rate_pct": null,
+          "overhead_vs_standard_stream_pct": -34.78
+        },
+        {
+          "method": "dart_flow",
+          "records": 20000,
+          "decision_accuracy_pct": 98.31,
+          "invariance_rate_pct": 100.0,
+          "mean_regret": 0.009,
+          "latency_ms_per_record": 0.0046,
+          "throughput_records_per_sec": 217638.7,
+          "mean_cost_units": 1.148,
+          "certification_failures": 1360,
+          "recovery_rate_pct": 100.0,
+          "overhead_vs_standard_stream_pct": 91.33
+        }
+      ]
+    },
+    "nyc_taxi": {
+      "status": "run",
+      "source": "NYC TLC yellow taxi trip records, January 2024 Parquet",
+      "total_trips_in_file": 2964624,
+      "sample": "All January 2024 pickups aggregated to hourly pickup counts",
+      "decision_task": "High demand hour alert when normalized hourly pickup count reaches the 90th percentile threshold",
+      "results": [
+        {
+          "method": "conventional_etl",
+          "records": 744,
+          "decision_accuracy_pct": 95.16,
+          "invariance_rate_pct": 60.22,
+          "mean_regret": 0.031,
+          "latency_ms_per_record": 0.0024,
+          "throughput_records_per_sec": 412055.3,
+          "mean_cost_units": 0.85,
+          "certification_failures": 0,
+          "recovery_rate_pct": null,
+          "overhead_vs_standard_stream_pct": 41.67
+        },
+        {
+          "method": "rule_based",
+          "records": 744,
+          "decision_accuracy_pct": 95.3,
+          "invariance_rate_pct": 48.92,
+          "mean_regret": 0.0299,
+          "latency_ms_per_record": 0.0028,
+          "throughput_records_per_sec": 357284.4,
+          "mean_cost_units": 0.472,
+          "certification_failures": 0,
+          "recovery_rate_pct": null,
+          "overhead_vs_standard_stream_pct": -21.33
+        },
+        {
+          "method": "standard_stream",
+          "records": 744,
+          "decision_accuracy_pct": 90.19,
+          "invariance_rate_pct": 18.41,
+          "mean_regret": 0.0728,
+          "latency_ms_per_record": 0.0023,
+          "throughput_records_per_sec": 429241.3,
+          "mean_cost_units": 0.6,
+          "certification_failures": 0,
+          "recovery_rate_pct": null,
+          "overhead_vs_standard_stream_pct": 0.0
+        },
+        {
+          "method": "ai_adaptive",
+          "records": 744,
+          "decision_accuracy_pct": 90.19,
+          "invariance_rate_pct": 22.04,
+          "mean_regret": 0.074,
+          "latency_ms_per_record": 0.0024,
+          "throughput_records_per_sec": 420289.6,
+          "mean_cost_units": 0.4236,
+          "certification_failures": 0,
+          "recovery_rate_pct": null,
+          "overhead_vs_standard_stream_pct": -29.4
+        },
+        {
+          "method": "dart_flow",
+          "records": 744,
+          "decision_accuracy_pct": 98.52,
+          "invariance_rate_pct": 100.0,
+          "mean_regret": 0.0082,
+          "latency_ms_per_record": 0.0047,
+          "throughput_records_per_sec": 211301.1,
+          "mean_cost_units": 1.5115,
+          "certification_failures": 321,
+          "recovery_rate_pct": 100.0,
+          "overhead_vs_standard_stream_pct": 151.92
+        }
+      ]
+    }
+  }
+}
